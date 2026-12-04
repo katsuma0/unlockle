@@ -19,8 +19,4 @@ final class UnlockleMonitorExtension: DeviceActivityMonitor {
             UnlockleEngine.live(withScheduler: false).endEmergencyUnlock()
         }
     }
-
-    override func intervalWillStartWarning(for activity: DeviceActivityName) {
-        super.intervalWillStartWarning(for: activity)
-    }
 }
