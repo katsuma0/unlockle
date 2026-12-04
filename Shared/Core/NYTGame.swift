@@ -31,6 +31,15 @@ enum NYTGame: String, Codable, CaseIterable, Identifiable, Hashable, Sendable {
         }
     }
 
+    /// The name as it reads mid-sentence: "yesterday's Mini", not "yesterday's The Mini".
+    var shortName: String {
+        switch self {
+        case .mini: "Mini"
+        case .crossword: "Crossword"
+        default: displayName
+        }
+    }
+
     var symbolName: String {
         switch self {
         case .wordle: "square.grid.3x3.fill"
